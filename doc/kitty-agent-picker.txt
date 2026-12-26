@@ -1,5 +1,5 @@
 *kitty-agent-picker.txt*
-                              For Neovim >= 0.8.0    Last change: 2026 July 20
+                          For Neovim >= 0.8.0    Last change: 2026 December 26
 
 ==============================================================================
 Table of Contents                       *kitty-agent-picker-table-of-contents*
@@ -80,7 +80,7 @@ USAGE                       *kitty-agent-picker-kitty-agent-picker.nvim-usage*
       if not win then
         return
       end
-    
+
       vim.print(win.id, win.cwd, win.title, win.agent_name)
     end)
 <
