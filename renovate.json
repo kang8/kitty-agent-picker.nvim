@@ -4,5 +4,13 @@
   "timezone": "Asia/Shanghai",
   "schedule": ["every weekend"],
   "minimumReleaseAge": "2 days",
-  "automerge": false
+  "automerge": false,
+  "packageRules": [
+    {
+      "matchUpdateTypes": ["patch"],
+      "groupName": "patch dependencies",
+      "groupSlug": "patch-dependencies",
+      "automerge": true
+    }
+  ]
 }
